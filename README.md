@@ -2,63 +2,73 @@
 
 ### Ruby on Rails Developer · Backend Engineer · Enterprise Software Developer
 
-I build software that solves real operational problems.
+I design and build software that solves real operational problems.
 
-Since 2018, I have been designing, developing and maintaining production Ruby on Rails applications. As the sole developer of several enterprise systems, I take ownership of the complete software lifecycle—from requirements analysis and system architecture to implementation, deployment and long-term support.
+Since 2018, I have been developing Ruby on Rails applications for enterprise environments, taking responsibility for the complete software lifecycle—from requirements analysis and system architecture to implementation, deployment and long-term maintenance.
 
-## What I build
+My engineering background helps me bridge the gap between business processes and software solutions. I enjoy understanding complex domains, designing clean architectures and building systems that become part of everyday business operations.
 
-- Enterprise telecom operations platforms
-- Billing and CDR processing systems
-- Workflow automation platforms
-- Network resource management systems
-- REST API integrations with enterprise infrastructure
-- Real-time web applications
+---
 
-## Tech Stack
+## What I Build
 
-**Backend**
+- Enterprise business applications
+- Workflow automation systems
+- Telecommunications software
+- Data processing and integration services
+- Backend APIs
+- Internal tools for business operations
 
-Ruby • Ruby on Rails • PostgreSQL • Redis • REST APIs
+---
 
-**Architecture & Infrastructure**
+## Core Technologies
 
-Docker • Docker Compose • Linux • Nginx • Puma
+### Backend
 
-**Background Processing**
+Ruby • Ruby on Rails • PostgreSQL
 
-Sidekiq • Solid Queue • Active Job
+### Architecture
 
-**Frontend**
+REST APIs • Domain Modeling • Background Processing
 
-Hotwire • Stimulus • Tailwind CSS • JavaScript
+### Infrastructure
 
-**Integrations**
+Docker • Linux • Nginx • Redis • Sidekiq
 
-LDAP • Kerberos SSO • NetBox API
+### Enterprise Integrations
 
-## Public Projects
+LDAP • Kerberos • Microsoft SQL Server • NetBox API
 
-### gRPC-Kafka-API
+---
 
-Demonstrates communication between services using gRPC and Apache Kafka.
+## Featured Projects
 
-### Test Guru
+### 📦 Agregator
+
+Rails application for importing, normalizing and aggregating supplier stock data from Excel files.
+
+### 🚀 gRPC-Kafka-API
+
+Experimental distributed system demonstrating communication using FastAPI, gRPC, Apache Kafka and ClickHouse.
+
+### ✅ Test Guru
 
 Ruby on Rails application for creating and taking online tests.
 
-### Vesmir
+> Most of my commercial work is maintained in private repositories because it consists of internal enterprise software developed for my employer.
 
-Ruby on Rails web application developed during my Ruby journey.
+---
 
-> Most of my production work is stored in private repositories because it consists of enterprise software developed for my employer or active commercial projects.
+## What I'm Focusing On
 
-## Currently
+- Enterprise Ruby on Rails development
+- PostgreSQL internals and query optimization
+- Software architecture
+- Distributed systems
+- Building maintainable backend applications
 
-- Improving my Ruby and PostgreSQL expertise
-- Deepening my understanding of software architecture
-- Preparing for international Ruby on Rails opportunities
+---
 
-## Connect with me
+## Connect
 
 - LinkedIn: https://linkedin.com/in/unrealimp
